@@ -931,7 +931,7 @@ generateSummaryButton.addEventListener("click", async function () {
 
         // Send extracted text to backend
         const response = await fetch(
-            "http://localhost:5000/api/summarize",
+            "https://studymate-ai-backend-33i9.onrender.com/api/summarize",
             {
                 method: "POST",
                 headers: {
@@ -1064,7 +1064,7 @@ generateQuestionsButton.addEventListener("click", async function () {
         questionsStatus.textContent = "Generating exam questions using AI...";
 
         const response = await fetch(
-            "http://localhost:5000/api/generate-questions",
+            "https://studymate-ai-backend-33i9.onrender.com/api/generate-questions",
             {
                 method: "POST",
                 headers: {
