@@ -6,11 +6,15 @@ const { GoogleGenAI } = require("@google/genai");
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: "https://studymate-ai-smoky-eta.vercel.app",
+    methods: ["GET", "POST", "OPTIONS"],
+    allowedHeaders: ["Content-Type"]
+}));
 app.use(express.json({ limit: "10mb" }));
 
 const PORT = process.env.PORT || 5000;
-const MODEL_NAME = "gemini-3.6-flash";
+const MODEL_NAME = "gemini-3.8-flash";
 
 const apiKey = process.env.GEMINI_API_KEY;
 
